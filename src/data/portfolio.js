@@ -15,9 +15,9 @@ export const PORTFOLIO_DATA = {
   },
   experience: [
     {
-      role: "Desarrollador",
+      role: "Desarrollador Full-Stack",
       company: "Sonder — Sistema de gestión de compras",
-      period: "",
+      period: "Nov 2026 - Actualidad",
       description: "Plataforma multiempresa para PyMEs que reemplaza Excel, correos y WhatsApp por un flujo digital con trazabilidad.",
       achievements: [
         "Desarrollé el flujo de compra completo: solicitud, aprobación, cotización, orden de compra en PDF y recepción.",
@@ -61,18 +61,21 @@ export const PORTFOLIO_DATA = {
   projects: [
     {
       name: "Sonder",
+      slug: "sonder",
+      portrait: true,
       description: "Sistema de gestión de compras multiempresa para PyMEs que reemplaza Excel, correos y WhatsApp por un flujo digital con trazabilidad.",
-      role: "Desarrollador",
-      challenge: "En muchas PyMEs las compras se gestionan entre hojas de Excel, correos y mensajes de WhatsApp, sin trazabilidad ni control. Sonder digitaliza todo el proceso en una sola plataforma multiempresa: desde la solicitud y su aprobación, hasta la cotización con proveedores, la orden de compra en PDF y la recepción, con datos aislados por empresa.",
+      role: "Desarrollador Full-Stack",
+      challenge: "En muchas PyMEs las compras se gestionan entre hojas de Excel, correos y mensajes de WhatsApp, sin trazabilidad ni control. Sonder digitaliza todo el proceso con tres aplicaciones sobre una sola API: Sonder Business (panel empresarial en Angular), Sonder Suppliers (portal de proveedores en Angular) y Sonder Mobile (app de empleados en Flutter). El flujo va de punta a punta: el empleado crea la solicitud desde el celular, se aprueba, se cotiza con proveedores, se genera la orden de compra en PDF y se registra la recepción, con datos aislados por empresa. Todo el desarrollo siguió Spec-Driven Development: ninguna funcionalidad se programó sin una spec aprobada.",
       features: [
         "Flujo completo: solicitud, aprobación, cotización, orden de compra en PDF y recepción",
         "Solicitudes de cotización (RFQ) a proveedores y comparación de ofertas",
-        "Aplicaciones para empresas, proveedores y empleados (móvil)",
+        "Panel empresarial y portal de proveedores web, y app móvil para empleados (Android)",
         "Roles de usuario y datos aislados por empresa (multiempresa)"
       ],
-      stack: [],
-      liveDemoUrl: "",
-      githubUrl: ""
+      stack: ["Angular", "Laravel", "PostgreSQL", "Flutter", "Docker"],
+      stackFull: ["Angular", "TypeScript", "Tailwind CSS", "Laravel", "PHP", "PostgreSQL", "Laravel Sanctum", "Flutter", "Dart", "Riverpod", "Docker", "Render", "Netlify"],
+      liveDemoUrl: "https://sonder-live.netlify.app",
+      githubUrl: "https://github.com/ErickBarbosa7/Sonder-Finance"
     },
     {
       name: "Kyro System",
