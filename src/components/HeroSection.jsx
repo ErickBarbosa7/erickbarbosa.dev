@@ -2,7 +2,7 @@ import { motion } from 'framer-motion';
 import { Code2, Download, Folder } from 'lucide-react';
 import { GithubIcon, LinkedinIcon } from './icons';
 import { PORTFOLIO_DATA } from '../data/portfolio';
-import profileImg from '../assets/me.jpeg';
+import profileImg from '../assets/me.jpeg?format=webp&quality=85';
 
 const CV_URL = '/cv/CV_Erick_Barbosa.pdf';
 
@@ -29,6 +29,8 @@ const HeroSection = () => {
           <img
             src={profileImg}
             alt={name}
+            width={400}
+            height={400}
             className="aspect-square w-full rounded-[2.5rem] object-cover shadow-xl shadow-stone-900/10 dark:shadow-black/40"
           />
 
