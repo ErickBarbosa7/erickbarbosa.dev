@@ -2,7 +2,7 @@
 
 - **Spec:** [spec.md](./spec.md) · **Plan:** [plan.md](./plan.md)
 
-- [ ] T1 — Instalar `vite-imagetools`, registrarlo en `vite.config.js` y quitar `lottie-react`.
+- [x] T1 — Instalar `vite-imagetools`, registrarlo en `vite.config.js` y quitar `lottie-react`.
 - [ ] T2 — Mover `kyro.png` a `src/assets/projects/kyro/`.
 - [ ] T3 — Crear `src/data/projectImages.js` con la carga por convención de carpetas.
 - [ ] T4 — Agregar `slug` y `portrait` a los proyectos en `portfolio.js`.
