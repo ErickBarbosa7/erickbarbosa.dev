@@ -2,20 +2,36 @@
  * Portada de la tarjeta de proyecto.
  * Un solo contorno: la captura se enmarca con un margen fino dentro de la
  * tarjeta, con esquinas concéntricas a las de la tarjeta (2rem - 0.75rem).
- * - Captura horizontal: ocupa toda la portada (object-cover, anclada arriba).
+ * - Captura horizontal: barra de ventana con tres botones y la captura debajo
+ *   (object-cover, anclada arriba).
  * - Captura vertical: dentro de un teléfono sobre fondo suave.
  * - Sin capturas: placeholder tipográfico con el nombre y el stack.
  */
 
 const isVertical = (image) => image.height > image.width;
 
+// Barra de ventana con los tres botones; forma parte de la misma portada
+// (sin borde propio) para no crear un segundo contorno.
+const WindowBar = () => (
+  <div className="flex h-6 shrink-0 items-center gap-1.5 bg-stone-50/90 px-3 dark:bg-stone-800/90">
+    <span className="h-2 w-2 rounded-full bg-stone-300 dark:bg-stone-600" />
+    <span className="h-2 w-2 rounded-full bg-stone-300 dark:bg-stone-600" />
+    <span className="h-2 w-2 rounded-full bg-stone-300 dark:bg-stone-600" />
+  </div>
+);
+
 const FullCover = ({ image, alt }) => (
-  <img
-    src={image.src}
-    alt={alt}
-    loading="lazy"
-    className="h-full w-full object-cover object-top transition-transform duration-500 ease-out group-hover:scale-[1.03]"
-  />
+  <div className="flex h-full flex-col">
+    <WindowBar />
+    <div className="min-h-0 flex-1 overflow-hidden">
+      <img
+        src={image.src}
+        alt={alt}
+        loading="lazy"
+        className="h-full w-full object-cover object-top transition-transform duration-500 ease-out group-hover:scale-[1.03]"
+      />
+    </div>
+  </div>
 );
 
 const PhoneFrame = ({ image, alt }) => (
