@@ -1,7 +1,7 @@
 # Spec: Optimizar imágenes del sitio
 
 - **ID:** 002
-- **Estado:** Borrador
+- **Estado:** Aprobada
 - **Issue:** #3
 - **Fecha:** 2026-12-20
 
@@ -9,7 +9,7 @@
 
 Las capturas de proyectos pesan cerca de 2.2 MB en total y todas están en PNG. La más pesada es la portada de Capitán Grill (`capitangrill.png`, ~916 kB a solo 1176×473), seguida de las capturas de Meraki (~300 kB cada una). En móvil o con conexión lenta, la sección de proyectos tarda en cargar y afecta la primera impresión y la puntuación de Lighthouse.
 
-Además, `src/assets/` contiene archivos que ninguna parte del código usa: `hero.png`, `react.svg`, `vite.svg`, `animations/developer.json` y `projects/studyhub/studyhub1.png`. En `public/`, `icons.svg` tampoco se referencia.
+Además, `src/assets/` contiene archivos que ninguna parte del código usa: `hero.png`, `react.svg`, `vite.svg` y `animations/developer.json`. `projects/studyhub/studyhub1.png` tampoco se usa, pero es una pantalla real de StudyHub que quedó fuera de la galería por error: se incluirá. En `public/`, `icons.svg` tampoco se referencia.
 
 ## Historias de usuario
 
@@ -36,6 +36,7 @@ Además, `src/assets/` contiene archivos que ninguna parte del código usa: `her
 - Optimizar fuentes, JavaScript o CSS.
 - Agregar capturas nuevas (Sonder va en la spec 001).
 
-## Preguntas abiertas
+## Decisiones
 
-1. ¿Prefieres que la optimización sea automática al hacer build (con un plugin de Vite) o convertir los archivos una sola vez y guardar los optimizados en el repo? Se decide en `plan.md`; la opción automática agrega una dependencia de desarrollo.
+- Optimización **automática en el build** con un plugin de Vite (decidido 2026-12-20): agregar capturas nuevas debe ser solo copiar archivos a una carpeta.
+- La foto de perfil también se optimiza.
