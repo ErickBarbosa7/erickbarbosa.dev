@@ -62,7 +62,6 @@ export const PORTFOLIO_DATA = {
     {
       name: "Sonder",
       slug: "sonder",
-      portrait: true,
       description: "Sistema de gestión de compras multiempresa para PyMEs que reemplaza Excel, correos y WhatsApp por un flujo digital con trazabilidad.",
       role: "Desarrollador Full-Stack",
       challenge: "En muchas PyMEs las compras se gestionan entre hojas de Excel, correos y mensajes de WhatsApp, sin trazabilidad ni control. Sonder digitaliza todo el proceso con tres aplicaciones sobre una sola API: Sonder Business (panel empresarial en Angular), Sonder Suppliers (portal de proveedores en Angular) y Sonder Mobile (app de empleados en Flutter). El flujo va de punta a punta: el empleado crea la solicitud desde el celular, se aprueba, se cotiza con proveedores, se genera la orden de compra en PDF y se registra la recepción, con datos aislados por empresa. Todo el desarrollo siguió Spec-Driven Development: ninguna funcionalidad se programó sin una spec aprobada.",
@@ -97,7 +96,6 @@ export const PORTFOLIO_DATA = {
     {
       name: "StudyHub",
       slug: "studyhub",
-      portrait: true,
       description: "Salas de estudio colaborativas en tiempo real con pomodoro compartido, tareas en vivo y chat, sin necesidad de registrarse.",
       role: "Desarrollador Full-Stack",
       challenge: "El mayor reto fue que todos en una sala vieran lo mismo al mismo tiempo, desde web o celular, sin recargar la página. Lo resolví con Socket.io: el pomodoro, las tareas y el chat se sincronizan en vivo entre todos los conectados. Para quitar fricción, cualquiera entra como invitado y puede crear una cuenta después sin perder sus salas, que entonces se vuelven persistentes. También reforcé la seguridad con validación de datos, límites de peticiones y control de acceso por sala. El proyecto se desarrolló con Spec-Driven Development y un flujo de ramas con pull requests.",
