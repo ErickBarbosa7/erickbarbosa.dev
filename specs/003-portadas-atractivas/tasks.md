@@ -2,7 +2,7 @@
 
 - **Spec:** [spec.md](./spec.md) · **Plan:** [plan.md](./plan.md)
 
-- [ ] T1 — Reemplazar capturas de Kyro, Meraki, Capitán Grill y reordenar Sonder.
+- [x] T1 — Reemplazar capturas de Kyro, Meraki, Capitán Grill y reordenar Sonder.
 - [ ] T2 — Agregar `as=metadata` en `projectImages.js`.
 - [ ] T3 — Crear `ProjectCover.jsx` (navegador, teléfono, placeholder).
 - [ ] T4 — Usar `ProjectCover` en `ProjectCard` y actualizar `ProjectsSection`.
