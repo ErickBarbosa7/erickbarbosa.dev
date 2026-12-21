@@ -1,0 +1,41 @@
+# Spec: Optimizar imágenes del sitio
+
+- **ID:** 002
+- **Estado:** Borrador
+- **Issue:** #3
+- **Fecha:** 2026-12-20
+
+## Problema
+
+Las capturas de proyectos pesan cerca de 2.2 MB en total y todas están en PNG. La más pesada es la portada de Capitán Grill (`capitangrill.png`, ~916 kB a solo 1176×473), seguida de las capturas de Meraki (~300 kB cada una). En móvil o con conexión lenta, la sección de proyectos tarda en cargar y afecta la primera impresión y la puntuación de Lighthouse.
+
+Además, `src/assets/` contiene archivos que ninguna parte del código usa: `hero.png`, `react.svg`, `vite.svg`, `animations/developer.json` y `projects/studyhub/studyhub1.png`. En `public/`, `icons.svg` tampoco se referencia.
+
+## Historias de usuario
+
+- Como **reclutador en el celular**, quiero que las capturas de proyectos carguen rápido para no abandonar la página.
+- Como **dueño del portafolio**, quiero una buena puntuación de rendimiento en Lighthouse, porque refleja la calidad de mi trabajo.
+- Como **dueño del portafolio**, quiero que agregar capturas nuevas siga siendo simple, sin pasos manuales complicados.
+
+## Criterios de aceptación
+
+- [ ] El peso total de las imágenes de proyectos se reduce al menos un 60% respecto a hoy (~2.2 MB).
+- [ ] Ninguna imagen de proyecto supera los 200 kB.
+- [ ] La calidad visual en tarjeta y en modal (pantalla completa) no se degrada de forma perceptible.
+- [ ] Las capturas verticales (StudyHub) se siguen viendo completas.
+- [ ] Las imágenes tienen dimensiones declaradas o reservan su espacio, para evitar saltos de diseño (CLS) al cargar.
+- [ ] Se eliminan los assets sin uso, confirmando antes que ninguno se usa.
+- [ ] Queda documentado en `CLAUDE.md` cómo agregar una captura nueva respetando la optimización.
+- [ ] Lighthouse (móvil) en rendimiento: igual o mejor que antes; se registran ambos valores en el PR.
+- [ ] Funciona en modo claro y oscuro, en móvil y escritorio.
+
+## Fuera de alcance
+
+- Cambiar el diseño de tarjetas, modal o galería.
+- Optimizar fuentes, JavaScript o CSS.
+- Agregar capturas nuevas (Sonder va en la spec 001).
+
+## Preguntas abiertas
+
+1. ¿La foto de perfil `me.jpeg` (56 kB, 400×400) también se optimiza, o se deja tal cual?
+2. ¿Prefieres que la optimización sea automática al hacer build (con un plugin de Vite) o convertir los archivos una sola vez y guardar los optimizados en el repo? Se decide en `plan.md`; la opción automática agrega una dependencia de desarrollo.
