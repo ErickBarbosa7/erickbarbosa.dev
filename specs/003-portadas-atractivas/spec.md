@@ -1,7 +1,7 @@
 # Spec: Portadas de proyectos atractivas y consistentes
 
 - **ID:** 003
-- **Estado:** Borrador
+- **Estado:** Aprobada
 - **Issue:** #9
 - **Fecha:** 2026-12-21
 
@@ -28,7 +28,7 @@ La sección de proyectos es lo primero que revisa un reclutador, y hoy sus porta
 - **Hover:** el marco sube ligeramente y la captura hace un zoom sutil, en lugar del zoom de toda la imagen.
 - **Portadas con interfaz real:** se reemplazan los logos por capturas de la aplicación en vivo:
   - Kyro System (`kyro-system.vercel.app`), Meraki (`getmeraki.vercel.app`) y Capitán Grill (`capitan-grill.vercel.app`).
-  - Las capturas anteriores pasan a la galería, no se pierden.
+  - Las capturas que solo muestran el logo se eliminan; las de diseños anteriores se reemplazan por capturas actuales. Las del panel de Capitán Grill se mantienen en la galería.
 - **Sin capturas (Bravo, Nestly):** placeholder tipográfico en estilo editorial (nombre del proyecto en serif sobre el fondo del marco, con las tecnologías principales), en lugar de `</>`.
 - **Modal:** la galería usa el mismo fondo y marco para que se vea igual que la tarjeta.
 
@@ -51,7 +51,8 @@ La sección de proyectos es lo primero que revisa un reclutador, y hoy sus porta
 - Rediseñar el modal más allá de la galería.
 - Capturas de pantallas que requieren iniciar sesión (paneles internos).
 
-## Preguntas abiertas
+## Decisiones
 
-1. ¿Te gusta la idea del marco de navegador/teléfono, o prefieres capturas limpias a todo lo ancho de la tarjeta (sin marco), solo corrigiendo recortes y proporciones?
-2. Para Bravo y Nestly, ¿tienes capturas o alguna demo/carpeta local de donde tomarlas? Si no, van con el placeholder tipográfico.
+- Estilo con marco de navegador o teléfono (decidido 2026-12-21).
+- Bravo y Nestly usan placeholder tipográfico (decidido 2026-12-21).
+- El tipo de marco se decide por la proporción de cada captura (vertical = teléfono), así que el campo `portrait` de los datos deja de ser necesario.
