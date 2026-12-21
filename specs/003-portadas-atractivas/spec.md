@@ -1,7 +1,7 @@
 # Spec: Portadas de proyectos atractivas y consistentes
 
 - **ID:** 003
-- **Estado:** Aprobada
+- **Estado:** Implementada
 - **Issue:** #9
 - **Fecha:** 2026-12-21
 
@@ -34,16 +34,16 @@ La sección de proyectos es lo primero que revisa un reclutador, y hoy sus porta
 
 ## Criterios de aceptación
 
-- [ ] Todas las tarjetas usan el mismo sistema de marco y fondo.
-- [ ] Ninguna portada muestra un logo recortado ni franjas vacías por proporción incorrecta.
-- [ ] Kyro System, Meraki y Capitán Grill tienen como portada una captura real de su interfaz.
-- [ ] Proyectos móviles (StudyHub, Sonder) se ven bien: marco de navegador para capturas de escritorio y de teléfono para capturas móviles.
-- [ ] Bravo y Nestly tienen un placeholder con identidad, no `</>`.
-- [ ] La galería del modal mantiene el estilo.
-- [ ] Agregar capturas sigue siendo solo copiar archivos a `src/assets/projects/<slug>/` (convención de la spec 002).
-- [ ] Funciona en modo claro y oscuro.
-- [ ] Funciona en móvil y escritorio.
-- [ ] Sin pérdida de rendimiento: las capturas nuevas pasan por la optimización WebP de la spec 002.
+- [x] Todas las tarjetas usan el mismo sistema de marco y fondo.
+- [x] Ninguna portada muestra un logo recortado ni franjas vacías por proporción incorrecta.
+- [x] Kyro System, Meraki y Capitán Grill tienen como portada una captura real de su interfaz.
+- [x] Proyectos móviles (StudyHub, Sonder) se ven bien: marco de navegador para capturas de escritorio y de teléfono para capturas móviles.
+- [x] Bravo y Nestly tienen un placeholder con identidad, no `</>`.
+- [x] La galería del modal mantiene el estilo.
+- [x] Agregar capturas sigue siendo solo copiar archivos a `src/assets/projects/<slug>/` (convención de la spec 002).
+- [x] Funciona en modo claro y oscuro.
+- [x] Funciona en móvil y escritorio.
+- [x] Sin pérdida de rendimiento: las capturas nuevas pasan por la optimización WebP de la spec 002.
 
 ## Fuera de alcance
 
