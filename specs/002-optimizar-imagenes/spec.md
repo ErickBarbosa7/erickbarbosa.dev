@@ -21,6 +21,7 @@ Además, `src/assets/` contiene archivos que ninguna parte del código usa: `her
 
 - [ ] El peso total de las imágenes de proyectos se reduce al menos un 60% respecto a hoy (~2.2 MB).
 - [ ] Ninguna imagen de proyecto supera los 200 kB.
+- [ ] La foto de perfil (`me.jpeg`, 56 kB) también se optimiza, sin perder nitidez en pantallas de alta densidad.
 - [ ] La calidad visual en tarjeta y en modal (pantalla completa) no se degrada de forma perceptible.
 - [ ] Las capturas verticales (StudyHub) se siguen viendo completas.
 - [ ] Las imágenes tienen dimensiones declaradas o reservan su espacio, para evitar saltos de diseño (CLS) al cargar.
@@ -37,5 +38,4 @@ Además, `src/assets/` contiene archivos que ninguna parte del código usa: `her
 
 ## Preguntas abiertas
 
-1. ¿La foto de perfil `me.jpeg` (56 kB, 400×400) también se optimiza, o se deja tal cual?
-2. ¿Prefieres que la optimización sea automática al hacer build (con un plugin de Vite) o convertir los archivos una sola vez y guardar los optimizados en el repo? Se decide en `plan.md`; la opción automática agrega una dependencia de desarrollo.
+1. ¿Prefieres que la optimización sea automática al hacer build (con un plugin de Vite) o convertir los archivos una sola vez y guardar los optimizados en el repo? Se decide en `plan.md`; la opción automática agrega una dependencia de desarrollo.
