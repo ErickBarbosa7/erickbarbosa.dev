@@ -98,19 +98,21 @@ export const PORTFOLIO_DATA = {
       name: "StudyHub",
       slug: "studyhub",
       portrait: true,
-      description: "Plataforma de salas de estudio colaborativas en tiempo real. Implementa comunicación bidireccional para sincronización de usuarios conectados.",
+      description: "Salas de estudio colaborativas en tiempo real con pomodoro compartido, tareas en vivo y chat, sin necesidad de registrarse.",
       role: "Desarrollador Full-Stack",
-      challenge: "El mayor reto fue lograr que todos los usuarios dentro de una sala vieran la misma información al mismo tiempo sin recargar la página. Lo resolví implementando comunicación bidireccional con WebSockets, sincronizando en tiempo real el estado de las salas y de los usuarios conectados.",
+      challenge: "El mayor reto fue que todos en una sala vieran lo mismo al mismo tiempo, desde web o celular, sin recargar la página. Lo resolví con Socket.io: el pomodoro, las tareas y el chat se sincronizan en vivo entre todos los conectados. Para quitar fricción, cualquiera entra como invitado y puede crear una cuenta después sin perder sus salas, que entonces se vuelven persistentes. También reforcé la seguridad con validación de datos, límites de peticiones y control de acceso por sala. El proyecto se desarrolló con Spec-Driven Development y un flujo de ramas con pull requests.",
       features: [
-        "Salas de estudio colaborativas",
-        "Sincronización en tiempo real con WebSockets",
-        "Gestión de usuarios conectados",
-        "Comunicación bidireccional cliente-servidor"
+        "Pomodoro compartido y sincronizado entre todos los participantes",
+        "Lista de tareas en vivo con estados de avance",
+        "Chat con vista previa de enlaces, respuestas y reacciones",
+        "Acceso como invitado y cuenta opcional con salas persistentes",
+        "Invitación a salas por código o QR",
+        "Integración con Spotify para ver y controlar la música"
       ],
-      stack: ["Flutter", "Node.js", "WebSockets", "MongoDB", "Render", "Netlify"],
-      stackFull: ["Flutter", "Dart", "Node.js", "WebSockets", "MongoDB", "Render", "Netlify"],
+      stack: ["Flutter", "Node.js", "TypeScript", "Socket.io", "MongoDB"],
+      stackFull: ["Flutter", "Dart", "Riverpod", "Node.js", "Express", "TypeScript", "Socket.io", "MongoDB", "Mongoose", "JWT", "Zod", "Docker", "Render", "Netlify"],
       liveDemoUrl: "https://studyhub-live.netlify.app/",
-      githubUrl: "https://github.com/ErickBarbosa7"
+      githubUrl: "https://github.com/ErickBarbosa7/StudyHub"
     },
     {
       name: "Bravo",
