@@ -76,6 +76,7 @@ export const PORTFOLIO_DATA = {
     },
     {
       name: "Kyro System",
+      slug: "kyro",
       description: "Sistema ERP moderno diseñado para gestionar costos, inventario y flujos de producción. Incluye catálogos de proveedores y configuraciones de temas dinámicos.",
       role: "Desarrollador Full-Stack",
       challenge: "La gestión de costos, inventario y producción suele estar dispersa en hojas de cálculo y herramientas aisladas, lo que genera errores y pérdida de tiempo. Construí un ERP web centralizado que unifica esos procesos en un solo sistema, con catálogos de proveedores y una interfaz personalizable mediante temas dinámicos.",
@@ -92,6 +93,8 @@ export const PORTFOLIO_DATA = {
     },
     {
       name: "StudyHub",
+      slug: "studyhub",
+      portrait: true,
       description: "Plataforma de salas de estudio colaborativas en tiempo real. Implementa comunicación bidireccional para sincronización de usuarios conectados.",
       role: "Desarrollador Full-Stack",
       challenge: "El mayor reto fue lograr que todos los usuarios dentro de una sala vieran la misma información al mismo tiempo sin recargar la página. Lo resolví implementando comunicación bidireccional con WebSockets, sincronizando en tiempo real el estado de las salas y de los usuarios conectados.",
@@ -123,6 +126,7 @@ export const PORTFOLIO_DATA = {
     },
     {
       name: "Meraki",
+      slug: "meraki",
       description: "Aplicación web lúdica y editorial para el descubrimiento de palabras. Incorpora físicas de animación, efectos de audio y microservicios.",
       role: "Desarrollador Frontend",
       challenge: "Crear una experiencia que despertara la curiosidad por palabras poco conocidas y sus significados. Meraki busca que las personas descubran palabras especiales, conozcan su significado y dejen un mensaje en ellas, convirtiendo cada palabra en una pequeña historia o recuerdo.",
@@ -139,6 +143,7 @@ export const PORTFOLIO_DATA = {
     },
     {
       name: "Capitán Grill",
+      slug: "capitangrill",
       description: "Plataforma integral para gestión de restaurante. Combina una moderna landing page con menú digital accesible por QR, y un dashboard administrativo para el control de inventario, registro de gastos y cierres diarios de caja.",
       stack: ["React", "Vite", ".NET", "MySQL", "Docker", "Vercel"],
       liveDemoUrl: "https://capitan-grill.vercel.app/inicio",

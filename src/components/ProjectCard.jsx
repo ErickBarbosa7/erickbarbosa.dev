@@ -1,8 +1,8 @@
 import { ExternalLink, Maximize2 } from 'lucide-react';
 import { GithubIcon } from './icons';
 
-const ProjectCard = ({ project, images = [], portrait = false, onOpen }) => {
-  const hasGallery = images.length > 0;
+const ProjectCard = ({ project, thumbnail, portrait = false, onOpen }) => {
+  const hasGallery = Boolean(thumbnail);
   const hasDetails = Boolean(
     project.role ||
       project.challenge ||
@@ -39,7 +39,7 @@ const ProjectCard = ({ project, images = [], portrait = false, onOpen }) => {
       {hasGallery ? (
         <div className="relative h-44 overflow-hidden border-b border-stone-200 bg-stone-100 dark:border-stone-800 dark:bg-stone-800/60">
           <img
-            src={images[0]}
+            src={thumbnail}
             alt={`Captura de ${project.name}`}
             loading="lazy"
             className={`h-full w-full transition-transform duration-300 group-hover:scale-105 ${
