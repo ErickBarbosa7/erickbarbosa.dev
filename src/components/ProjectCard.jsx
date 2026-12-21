@@ -79,7 +79,7 @@ const ProjectCard = ({ project, images = [], portrait = false, onOpen }) => {
         </p>
 
         <div className="mt-4 flex flex-wrap gap-2">
-          {project.stack.map((tech) => (
+          {(project.stack ?? []).map((tech) => (
             <span
               key={tech}
               className="rounded-full bg-stone-100 px-3 py-1 font-mono text-xs font-medium text-stone-600 dark:bg-stone-800 dark:text-stone-300"
@@ -89,6 +89,7 @@ const ProjectCard = ({ project, images = [], portrait = false, onOpen }) => {
           ))}
         </div>
 
+        {(project.liveDemoUrl || project.githubUrl) && (
         <div className="mt-5 flex items-center gap-5 border-t border-stone-200 pt-4 dark:border-stone-800">
           {project.liveDemoUrl && (
             <a
@@ -101,16 +102,19 @@ const ProjectCard = ({ project, images = [], portrait = false, onOpen }) => {
               <ExternalLink size={15} /> Demo
             </a>
           )}
-          <a
-            href={project.githubUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            onClick={(event) => event.stopPropagation()}
-            className="inline-flex items-center gap-1.5 text-sm font-medium text-stone-600 transition-colors hover:text-stone-900 dark:text-stone-300 dark:hover:text-white"
-          >
-            <GithubIcon size={15} /> GitHub
-          </a>
+          {project.githubUrl && (
+            <a
+              href={project.githubUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              onClick={(event) => event.stopPropagation()}
+              className="inline-flex items-center gap-1.5 text-sm font-medium text-stone-600 transition-colors hover:text-stone-900 dark:text-stone-300 dark:hover:text-white"
+            >
+              <GithubIcon size={15} /> GitHub
+            </a>
+          )}
         </div>
+        )}
       </div>
     </article>
   );

@@ -1,7 +1,8 @@
 export const PORTFOLIO_DATA = {
  personalInfo: {
     name: "Erick Barbosa",
-    title: "Desarrollador Full-Stack", 
+    title: "Desarrollador Full-Stack",
+    availability: "Estudiante de Ingeniería en Sistemas · Disponible para prácticas profesionales",
     tagline: "Desarrollador Full-Stack enfocado en construir software moderno, escalable y centrado en el usuario.",
     email: "erickbarbosa.dev@gmail.com",
     phone: "415-566-5431",
@@ -14,25 +15,36 @@ export const PORTFOLIO_DATA = {
   },
   experience: [
     {
+      role: "Desarrollador",
+      company: "Sonder — Sistema de gestión de compras",
+      period: "",
+      description: "Plataforma multiempresa para PyMEs que reemplaza Excel, correos y WhatsApp por un flujo digital con trazabilidad.",
+      achievements: [
+        "Desarrollé el flujo de compra completo: solicitud, aprobación, cotización, orden de compra en PDF y recepción.",
+        "Implementé solicitudes de cotización (RFQ) a proveedores y la comparación de sus ofertas para seleccionar la mejor.",
+        "Construí aplicaciones para empresas, proveedores y empleados (móvil), con roles de usuario y datos aislados por empresa."
+      ]
+    },
+    {
       role: "Planning Manager",
       company: "Cafe Dragon (Proyecto académico)",
       period: "Ene 2026 - Actualidad",
-      description: "Liderazgo en proyecto de equipo (10 integrantes) bajo la metodología TSP (Team Software Process).",
+      description: "Proyecto de equipo (10 integrantes) desarrollado bajo metodología TSP (Team Software Process), con roles definidos y entregas por sprint.",
       achievements: [
         "Coordiné la planificación de 4 sprints de 2 semanas, priorizando el backlog según dependencias críticas entre backend y frontend.",
-        "Di seguimiento a la carga de trabajo mediante estimación por puntos y horas reales, reduciendo cuellos de botella.",
-        "Aseguré el cumplimiento de hitos del proyecto gestionando las interacciones del equipo full-stack."
+        "Di seguimiento a la carga de trabajo del equipo mediante estimación por puntos y horas reales, reduciendo cuellos de botella entre áreas.",
+        "Aseguré el cumplimiento de hitos del proyecto trabajando junto a un equipo full-stack de 10 personas."
       ]
     },
     {
       role: "Desarrollador Full-Stack",
-      company: "Proyecto Nestly",
+      company: "Proyecto Nestly (Proyecto académico)",
       period: "Feb 2025 - Sep 2025",
-      description: "Desarrollo de una plataforma web para la publicación y renta de propiedades en un equipo de 4 integrantes.",
+      description: "Aplicación web para publicación y renta de propiedades, desarrollada en equipo de 4 integrantes.",
       achievements: [
-        "Desarrollé el frontend con Angular y Tailwind CSS, consumiendo una API REST construida en Laravel.",
-        "Participé en el modelado y diseño de la base de datos relacional en MySQL.",
-        "Implementé Docker para estandarizar el entorno de desarrollo y validé endpoints utilizando Postman."
+        "Desarrollé el frontend con Angular y Tailwind CSS, e integré funcionalidades del backend construido en Laravel.",
+        "Participé en el diseño de la base de datos en MySQL para el manejo de propiedades, usuarios y publicaciones.",
+        "Usé Docker para levantar el entorno de desarrollo en contenedores y Postman para probar y validar los endpoints antes de integrarlos al frontend."
       ]
     },
     {
@@ -47,6 +59,21 @@ export const PORTFOLIO_DATA = {
     }
   ],
   projects: [
+    {
+      name: "Sonder",
+      description: "Sistema de gestión de compras multiempresa para PyMEs que reemplaza Excel, correos y WhatsApp por un flujo digital con trazabilidad.",
+      role: "Desarrollador",
+      challenge: "En muchas PyMEs las compras se gestionan entre hojas de Excel, correos y mensajes de WhatsApp, sin trazabilidad ni control. Sonder digitaliza todo el proceso en una sola plataforma multiempresa: desde la solicitud y su aprobación, hasta la cotización con proveedores, la orden de compra en PDF y la recepción, con datos aislados por empresa.",
+      features: [
+        "Flujo completo: solicitud, aprobación, cotización, orden de compra en PDF y recepción",
+        "Solicitudes de cotización (RFQ) a proveedores y comparación de ofertas",
+        "Aplicaciones para empresas, proveedores y empleados (móvil)",
+        "Roles de usuario y datos aislados por empresa (multiempresa)"
+      ],
+      stack: [],
+      liveDemoUrl: "",
+      githubUrl: ""
+    },
     {
       name: "Kyro System",
       description: "Sistema ERP moderno diseñado para gestionar costos, inventario y flujos de producción. Incluye catálogos de proveedores y configuraciones de temas dinámicos.",
@@ -147,8 +174,16 @@ export const PORTFOLIO_DATA = {
     frontend: ["HTML", "CSS", "Tailwind CSS", "JavaScript", "TypeScript", "React", "Angular"],
     backend: ["Node.js", "Laravel", "PHP", "Java", "C#", ".NET"],
     database: ["MySQL", "PostgreSQL", "MongoDB", "SQL"],
-    tools: ["Git", "GitHub", "Docker", "Postman", "n8n", "Figma"]
+    tools: ["Git", "GitHub", "Docker", "Postman", "n8n", "Figma"],
+    methodologies: ["Scrum/Sprints", "TSP (Team Software Process)", "Trabajo ágil en equipo"]
   },
+  education: {
+    degree: "Ingeniería en Sistemas",
+    school: "Instituto Sanmiguelense",
+    period: "2022 - 2026",
+    status: "95% de la carrera concluido (con certificado). Pendiente: prácticas profesionales."
+  },
+  languages: [{ name: "Inglés", level: "B2" }],
   softSkills: [
     "Trabajo en equipo", 
     "Resolución de problemas",

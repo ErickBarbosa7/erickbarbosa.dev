@@ -1,4 +1,4 @@
-import { Code2, Database, HeartHandshake, Server, Wrench } from 'lucide-react';
+import { Code2, Database, HeartHandshake, Languages, Server, Users, Wrench } from 'lucide-react';
 import FadeIn from './FadeIn';
 import { PORTFOLIO_DATA } from '../data/portfolio';
 
@@ -7,10 +7,11 @@ const categories = [
   { title: 'Backend', Icon: Server, key: 'backend' },
   { title: 'Bases de Datos', Icon: Database, key: 'database' },
   { title: 'Herramientas', Icon: Wrench, key: 'tools' },
+  { title: 'Metodologías', Icon: Users, key: 'methodologies', wide: true },
 ];
 
 const SkillsSection = () => {
-  const { skills, softSkills } = PORTFOLIO_DATA;
+  const { skills, softSkills, languages = [] } = PORTFOLIO_DATA;
 
   return (
     <section id="habilidades" className="scroll-mt-24 py-24">
@@ -28,10 +29,12 @@ const SkillsSection = () => {
           {/* Habilidades técnicas */}
           <FadeIn>
             <div className="grid gap-4 sm:grid-cols-2">
-              {categories.map(({ title, Icon, key }) => (
+              {categories.filter(({ key }) => skills[key]?.length).map(({ title, Icon, key, wide }) => (
                 <div
                   key={key}
-                  className="rounded-[2rem] border border-stone-200 bg-white p-5 dark:border-stone-800 dark:bg-stone-900"
+                  className={`rounded-[2rem] border border-stone-200 bg-white p-5 dark:border-stone-800 dark:bg-stone-900 ${
+                    wide ? 'sm:col-span-2' : ''
+                  }`}
                 >
                   <div className="mb-3 flex items-center gap-3">
                     <span className="flex h-9 w-9 items-center justify-center rounded-full bg-stone-900 text-white dark:bg-stone-100 dark:text-stone-900">
@@ -79,6 +82,29 @@ const SkillsSection = () => {
                   </li>
                 ))}
               </ul>
+
+              {languages.length > 0 && (
+                <div className="mt-6 border-t border-stone-200 pt-5 dark:border-stone-800">
+                  <div className="flex items-center gap-3">
+                    <span className="flex h-9 w-9 items-center justify-center rounded-full bg-stone-900 text-white dark:bg-stone-100 dark:text-stone-900">
+                      <Languages size={16} />
+                    </span>
+                    <h3 className="font-semibold text-stone-900 dark:text-stone-50">
+                      Idiomas
+                    </h3>
+                  </div>
+                  <ul className="mt-3 flex flex-wrap gap-2.5">
+                    {languages.map(({ name, level }) => (
+                      <li
+                        key={name}
+                        className="rounded-full bg-stone-100 px-4 py-1.5 text-sm font-medium text-stone-700 dark:bg-stone-800 dark:text-stone-200"
+                      >
+                        {name} · {level}
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              )}
             </div>
           </FadeIn>
         </div>

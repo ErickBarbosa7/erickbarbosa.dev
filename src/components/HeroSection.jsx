@@ -12,7 +12,7 @@ const socials = [
 ];
 
 const HeroSection = () => {
-  const { name } = PORTFOLIO_DATA.personalInfo;
+  const { name, availability } = PORTFOLIO_DATA.personalInfo;
   const { description } = PORTFOLIO_DATA.aboutMe;
   const [firstName, ...rest] = name.split(' ');
 
@@ -41,6 +41,13 @@ const HeroSection = () => {
               <span className="italic text-stone-500">{rest.join(' ')}</span>
             </h1>
           </div>
+
+          {availability && (
+            <p className="mt-5 inline-flex items-center gap-2 rounded-full border border-stone-200 bg-white px-4 py-1.5 text-xs font-medium text-stone-600 dark:border-stone-800 dark:bg-stone-900 dark:text-stone-300">
+              <span className="h-2 w-2 shrink-0 rounded-full bg-emerald-500" />
+              {availability}
+            </p>
+          )}
         </motion.div>
 
         {/* Derecha: About Me + acciones */}

@@ -73,9 +73,11 @@ const ExperienceSection = () => {
                           </p>
                         </div>
 
-                        <span className="shrink-0 self-start rounded-full border border-stone-200 px-4 py-1.5 text-xs font-medium whitespace-nowrap text-stone-500 dark:border-stone-700 dark:text-stone-400">
-                          {job.period}
-                        </span>
+                        {job.period && (
+                          <span className="shrink-0 self-start rounded-full border border-stone-200 px-4 py-1.5 text-xs font-medium whitespace-nowrap text-stone-500 dark:border-stone-700 dark:text-stone-400">
+                            {job.period}
+                          </span>
+                        )}
                       </div>
 
                       <p className="mt-5 leading-relaxed text-stone-600 dark:text-stone-300">
