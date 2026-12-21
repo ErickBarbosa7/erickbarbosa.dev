@@ -1,7 +1,7 @@
 # Spec: Optimizar imágenes del sitio
 
 - **ID:** 002
-- **Estado:** Aprobada
+- **Estado:** Implementada
 - **Issue:** #3
 - **Fecha:** 2026-12-20
 
@@ -19,16 +19,16 @@ Además, `src/assets/` contiene archivos que ninguna parte del código usa: `her
 
 ## Criterios de aceptación
 
-- [ ] El peso total de las imágenes de proyectos se reduce al menos un 60% respecto a hoy (~2.2 MB).
-- [ ] Ninguna imagen de proyecto supera los 200 kB.
-- [ ] La foto de perfil (`me.jpeg`, 56 kB) también se optimiza, sin perder nitidez en pantallas de alta densidad.
-- [ ] La calidad visual en tarjeta y en modal (pantalla completa) no se degrada de forma perceptible.
-- [ ] Las capturas verticales (StudyHub) se siguen viendo completas.
-- [ ] Las imágenes tienen dimensiones declaradas o reservan su espacio, para evitar saltos de diseño (CLS) al cargar.
-- [ ] Se eliminan los assets sin uso, confirmando antes que ninguno se usa.
-- [ ] Queda documentado en `CLAUDE.md` cómo agregar una captura nueva respetando la optimización.
-- [ ] Lighthouse (móvil) en rendimiento: igual o mejor que antes; se registran ambos valores en el PR.
-- [ ] Funciona en modo claro y oscuro, en móvil y escritorio.
+- [x] El peso total de las imágenes de proyectos se reduce al menos un 60% respecto a hoy (~2.2 MB).
+- [x] Ninguna imagen de proyecto supera los 200 kB.
+- [x] La foto de perfil (`me.jpeg`, 56 kB) también se optimiza, sin perder nitidez en pantallas de alta densidad.
+- [x] La calidad visual en tarjeta y en modal (pantalla completa) no se degrada de forma perceptible.
+- [x] Las capturas verticales (StudyHub) se siguen viendo completas.
+- [x] Las imágenes tienen dimensiones declaradas o reservan su espacio, para evitar saltos de diseño (CLS) al cargar.
+- [x] Se eliminan los assets sin uso, confirmando antes que ninguno se usa.
+- [x] Queda documentado en `CLAUDE.md` cómo agregar una captura nueva respetando la optimización.
+- [x] Lighthouse (móvil) en rendimiento: igual o mejor que antes; se registran ambos valores en el PR.
+- [x] Funciona en modo claro y oscuro, en móvil y escritorio.
 
 ## Fuera de alcance
 
