@@ -40,7 +40,7 @@ const ProjectCard = ({ project, cover, onOpen }) => {
       <div className="relative">
         <ProjectCover project={project} cover={cover} />
         {isInteractive && (
-          <div className="absolute inset-0 flex items-end justify-end p-4 opacity-0 transition-opacity duration-300 group-hover:opacity-100">
+          <div className="absolute inset-0 flex items-end justify-end p-6 opacity-0 transition-opacity duration-300 group-hover:opacity-100">
             <span className="flex items-center gap-2 rounded-full bg-stone-900/90 px-4 py-2 text-xs font-medium text-white shadow-lg backdrop-blur dark:bg-white/90 dark:text-stone-900">
               <Maximize2 size={14} /> {hasGallery ? 'Ver galería' : 'Ver más'}
             </span>
