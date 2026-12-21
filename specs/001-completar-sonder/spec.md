@@ -1,7 +1,7 @@
 # Spec: Completar proyecto Sonder
 
 - **ID:** 001
-- **Estado:** Aprobada
+- **Estado:** Implementada
 - **Issue:** #2
 - **Fecha:** 2026-12-20
 
@@ -18,14 +18,14 @@ Sonder es el proyecto más reciente y relevante del CV (sistema de gestión de c
 
 ## Criterios de aceptación
 
-- [ ] La tarjeta de Sonder muestra una captura real como portada en lugar del placeholder `</>`.
-- [ ] Al abrir Sonder, el modal muestra una galería con todas sus capturas.
-- [ ] La tarjeta muestra las tecnologías principales (`stack`) y el modal el stack completo (`stackFull`).
-- [ ] La experiencia de Sonder muestra su periodo con el mismo formato que las demás (ej. `Ene 2026 - Actualidad`).
-- [ ] La tarjeta y el modal enlazan a la demo (landing) y al repositorio público.
-- [ ] El modal describe las tres apps (Business, Suppliers, Mobile) y el flujo de compra de punta a punta.
-- [ ] Funciona en modo claro y oscuro.
-- [ ] Funciona en móvil y escritorio.
+- [x] La tarjeta de Sonder muestra una captura real como portada en lugar del placeholder `</>`.
+- [x] Al abrir Sonder, el modal muestra una galería con todas sus capturas.
+- [x] La tarjeta muestra las tecnologías principales (`stack`) y el modal el stack completo (`stackFull`).
+- [x] La experiencia de Sonder muestra su periodo con el mismo formato que las demás (ej. `Ene 2026 - Actualidad`).
+- [x] La tarjeta y el modal enlazan a la demo (landing) y al repositorio público.
+- [x] El modal describe las tres apps (Business, Suppliers, Mobile) y el flujo de compra de punta a punta.
+- [x] Funciona en modo claro y oscuro.
+- [x] Funciona en móvil y escritorio.
 
 ## Fuera de alcance
 
