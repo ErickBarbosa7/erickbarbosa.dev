@@ -1,7 +1,7 @@
 # Spec: Completar proyecto Sonder
 
 - **ID:** 001
-- **Estado:** Borrador
+- **Estado:** Aprobada
 - **Issue:** #2
 - **Fecha:** 2026-12-20
 
@@ -39,14 +39,15 @@ Fuente: repositorio local `../../Sonder-Finance` (relativo a la raíz de este re
 
 - **Qué es:** plataforma de gestión de compras empresariales (procurement) con tres apps sobre una sola API: Sonder Business (panel empresarial, Angular), Sonder Suppliers (portal de proveedores, Angular) y Sonder Mobile (app de empleados, Flutter, publicada para Android).
 - **Rol:** Desarrollador Full-Stack. Autor de todos los commits del repositorio.
-- **Periodo:** primer commit 30 nov 2026, último 8 dic 2026 → `Nov 2026 - Dic 2026` (a confirmar).
+- **Periodo:** `Nov 2026 - Actualidad` (primer commit 30 nov 2026; sigue en desarrollo).
 - **Stack resumido (tarjeta):** Angular, Laravel, PostgreSQL, Flutter, Docker.
 - **Stack completo (modal):** Angular, TypeScript, Tailwind CSS, Laravel, PHP, PostgreSQL, Laravel Sanctum, Flutter, Dart, Riverpod, Docker, Render, Netlify.
 - **Demo:** https://sonder-live.netlify.app (landing pública).
 - **Repositorio:** https://github.com/ErickBarbosa7/Sonder-Finance
-- **Capturas disponibles** (`Sonder-Finance/docs/img/play-store/`): `feature-graphic-1024x500.png` (horizontal, sirve de portada) y 7 capturas verticales de la app móvil (1080×1920). No hay capturas del panel web.
+- **Capturas disponibles** (`Sonder-Finance/docs/img/play-store/`): `feature-graphic-1024x500.png` (horizontal, sirve de portada) y 7 capturas verticales de la app móvil (1080×1920). Captura de la landing pública tomada de https://sonder-live.netlify.app. El panel web requiere cuenta, así que no hay capturas de su interior.
 - **Metodología:** Spec-Driven Development, con más de 70 specs en el repositorio; vale mencionarlo en el reto del proyecto.
 
-## Preguntas abiertas
+## Decisiones
 
-1. ¿El periodo es `Nov 2026 - Dic 2026`, o Sonder sigue en desarrollo (`Nov 2026 - Actualidad`)?
+- Periodo `Nov 2026 - Actualidad` (decidido 2026-12-20).
+- Las capturas se agregan con la convención de carpetas de la spec 002, así que esta feature depende de ella.
