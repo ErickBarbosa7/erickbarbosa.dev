@@ -4,6 +4,7 @@
  * El primer archivo en orden alfabético es la portada.
  * vite-imagetools las convierte a WebP en el build, en dos tamaños:
  * miniatura para la tarjeta y versión grande para el modal.
+ * Cada captura es un objeto { src, width, height }.
  */
 
 const thumbModules = import.meta.glob(
@@ -11,7 +12,7 @@ const thumbModules = import.meta.glob(
   {
     eager: true,
     import: 'default',
-    query: '?w=800&format=webp&quality=80&withoutEnlargement',
+    query: '?w=800&format=webp&quality=80&withoutEnlargement&as=metadata',
   },
 );
 
@@ -20,7 +21,7 @@ const fullModules = import.meta.glob(
   {
     eager: true,
     import: 'default',
-    query: '?w=1600&format=webp&quality=80&withoutEnlargement',
+    query: '?w=1600&format=webp&quality=80&withoutEnlargement&as=metadata',
   },
 );
 
