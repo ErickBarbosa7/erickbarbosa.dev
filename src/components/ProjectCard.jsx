@@ -1,8 +1,9 @@
 import { ExternalLink, Maximize2 } from 'lucide-react';
 import { GithubIcon } from './icons';
+import ProjectCover from './ProjectCover';
 
-const ProjectCard = ({ project, thumbnail, portrait = false, onOpen }) => {
-  const hasGallery = Boolean(thumbnail);
+const ProjectCard = ({ project, cover, onOpen }) => {
+  const hasGallery = Boolean(cover);
   const hasDetails = Boolean(
     project.role ||
       project.challenge ||
@@ -35,39 +36,17 @@ const ProjectCard = ({ project, thumbnail, portrait = false, onOpen }) => {
           : 'hover:-translate-y-1 hover:border-stone-400 dark:hover:border-stone-600'
       }`}
     >
-      {/* Captura del proyecto o placeholder */}
-      {hasGallery ? (
-        <div className="relative h-44 overflow-hidden border-b border-stone-200 bg-stone-100 dark:border-stone-800 dark:bg-stone-800/60">
-          <img
-            src={thumbnail}
-            alt={`Captura de ${project.name}`}
-            loading="lazy"
-            className={`h-full w-full transition-transform duration-300 group-hover:scale-105 ${
-              portrait ? 'object-contain' : 'object-cover object-top'
-            }`}
-          />
-          {hasGallery && (
-            <div className="absolute inset-0 flex items-center justify-center bg-stone-950/0 opacity-0 transition-all duration-300 group-hover:bg-stone-950/40 group-hover:opacity-100">
-              <span className="flex items-center gap-2 rounded-full bg-white/90 px-4 py-2 text-sm font-medium text-stone-900 shadow-lg">
-                <Maximize2 size={15} /> Ver galería
-              </span>
-            </div>
-          )}
-        </div>
-      ) : (
-        <div className="relative flex h-44 items-center justify-center border-b border-stone-200 bg-stone-100 dark:border-stone-800 dark:bg-stone-800/60">
-          <span className="font-serif text-4xl text-stone-300 italic transition-colors group-hover:text-stone-500 dark:text-stone-700 dark:group-hover:text-stone-400">
-            {'</>'}
-          </span>
-          {isInteractive && !hasGallery && (
-            <div className="absolute inset-0 flex items-center justify-center bg-stone-950/0 opacity-0 transition-all duration-300 group-hover:bg-stone-950/40 group-hover:opacity-100">
-              <span className="flex items-center gap-2 rounded-full bg-white/90 px-4 py-2 text-sm font-medium text-stone-900 shadow-lg">
-                <Maximize2 size={15} /> Ver más
-              </span>
-            </div>
-          )}
-        </div>
-      )}
+      {/* Portada: captura enmarcada o placeholder */}
+      <div className="relative">
+        <ProjectCover project={project} cover={cover} />
+        {isInteractive && (
+          <div className="absolute inset-0 flex items-end justify-end p-4 opacity-0 transition-opacity duration-300 group-hover:opacity-100">
+            <span className="flex items-center gap-2 rounded-full bg-stone-900/90 px-4 py-2 text-xs font-medium text-white shadow-lg backdrop-blur dark:bg-white/90 dark:text-stone-900">
+              <Maximize2 size={14} /> {hasGallery ? 'Ver galería' : 'Ver más'}
+            </span>
+          </div>
+        )}
+      </div>
 
       <div className="flex flex-grow flex-col p-6">
         <h3 className="font-serif text-xl font-bold text-stone-900 dark:text-stone-50">
