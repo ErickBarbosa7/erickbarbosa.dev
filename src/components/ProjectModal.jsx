@@ -9,7 +9,7 @@ import {
 } from 'lucide-react';
 import { GithubIcon } from './icons';
 
-const ProjectModal = ({ project, images = [], portrait = false, onClose }) => {
+const ProjectModal = ({ project, images = [], onClose }) => {
   const [index, setIndex] = useState(0);
   const total = images.length;
 
@@ -87,17 +87,19 @@ const ProjectModal = ({ project, images = [], portrait = false, onClose }) => {
           
           {/* Galería (Arriba del todo para mayor impacto visual) */}
           {total > 0 && (
-            <div className="group relative mb-10 flex h-[250px] w-full items-center justify-center overflow-hidden rounded-[1.5rem] bg-stone-50 dark:bg-stone-950 sm:h-[350px] lg:h-[400px]">
+            <div className="group relative mb-10 flex h-[260px] w-full items-center justify-center overflow-hidden rounded-[1.5rem] bg-gradient-to-br from-stone-100 to-stone-200 p-5 dark:from-stone-800 dark:to-stone-950 sm:h-[380px] sm:p-8 lg:h-[440px]">
               <AnimatePresence mode="wait">
                 <motion.img
                   key={index}
-                  src={images[index]}
-                  initial={{ opacity: 0 }}
-                  animate={{ opacity: 1 }}
-                  exit={{ opacity: 0 }}
+                  src={images[index].src}
+                  initial={{ opacity: 0, y: 8 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  exit={{ opacity: 0, y: -8 }}
                   transition={{ duration: 0.2 }}
-                  className={`h-full w-full ${
-                    portrait ? 'object-contain' : 'object-cover'
+                  className={`max-h-full max-w-full object-contain shadow-2xl shadow-stone-900/25 dark:shadow-black/50 ${
+                    images[index].height > images[index].width
+                      ? 'rounded-[1.75rem] border-[6px] border-stone-900 dark:border-stone-700'
+                      : 'rounded-xl ring-1 ring-stone-900/10 dark:ring-white/10'
                   }`}
                   alt={`${project.name} - Captura ${index + 1}`}
                 />
