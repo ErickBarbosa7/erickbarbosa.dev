@@ -22,8 +22,8 @@ Sonder es el proyecto más reciente y relevante del CV (sistema de gestión de c
 - [ ] Al abrir Sonder, el modal muestra una galería con todas sus capturas.
 - [ ] La tarjeta muestra las tecnologías principales (`stack`) y el modal el stack completo (`stackFull`).
 - [ ] La experiencia de Sonder muestra su periodo con el mismo formato que las demás (ej. `Ene 2026 - Actualidad`).
-- [ ] Si hay demo o repositorio públicos, aparecen sus enlaces; si no, la tarjeta no muestra enlaces rotos ni vacíos.
-- [ ] Si el proyecto es privado o de una empresa, la UI lo indica sin mostrar enlaces (ver preguntas abiertas).
+- [ ] La tarjeta y el modal enlazan a la demo (landing) y al repositorio público.
+- [ ] El modal describe las tres apps (Business, Suppliers, Mobile) y el flujo de compra de punta a punta.
 - [ ] Funciona en modo claro y oscuro.
 - [ ] Funciona en móvil y escritorio.
 
@@ -33,10 +33,20 @@ Sonder es el proyecto más reciente y relevante del CV (sistema de gestión de c
 - Cambiar el orden de los proyectos o de las experiencias.
 - Optimizar el peso de las capturas (cubierto por la spec 002).
 
+## Datos del proyecto
+
+Fuente: repositorio local `../../Sonder-Finance` (relativo a la raíz de este repo) (https://github.com/ErickBarbosa7/Sonder-Finance, público).
+
+- **Qué es:** plataforma de gestión de compras empresariales (procurement) con tres apps sobre una sola API: Sonder Business (panel empresarial, Angular), Sonder Suppliers (portal de proveedores, Angular) y Sonder Mobile (app de empleados, Flutter, publicada para Android).
+- **Rol:** Desarrollador Full-Stack. Autor de todos los commits del repositorio.
+- **Periodo:** primer commit 30 nov 2026, último 8 dic 2026 → `Nov 2026 - Dic 2026` (a confirmar).
+- **Stack resumido (tarjeta):** Angular, Laravel, PostgreSQL, Flutter, Docker.
+- **Stack completo (modal):** Angular, TypeScript, Tailwind CSS, Laravel, PHP, PostgreSQL, Laravel Sanctum, Flutter, Dart, Riverpod, Docker, Render, Netlify.
+- **Demo:** https://sonder-live.netlify.app (landing pública).
+- **Repositorio:** https://github.com/ErickBarbosa7/Sonder-Finance
+- **Capturas disponibles** (`Sonder-Finance/docs/img/play-store/`): `feature-graphic-1024x500.png` (horizontal, sirve de portada) y 7 capturas verticales de la app móvil (1080×1920). No hay capturas del panel web.
+- **Metodología:** Spec-Driven Development, con más de 70 specs en el repositorio; vale mencionarlo en el reto del proyecto.
+
 ## Preguntas abiertas
 
-1. ¿Qué tecnologías usa Sonder? (frontend, backend, base de datos, móvil, despliegue)
-2. ¿Fechas de inicio y fin (o "Actualidad")?
-3. ¿Hay demo pública y/o repositorio público? ¿O es privado/confidencial?
-4. ¿Las capturas son de escritorio, de móvil, o ambas? (las verticales se muestran completas, como StudyHub)
-5. ¿Tu rol fue "Desarrollador" o algo más específico, como "Desarrollador Full-Stack"?
+1. ¿El periodo es `Nov 2026 - Dic 2026`, o Sonder sigue en desarrollo (`Nov 2026 - Actualidad`)?
