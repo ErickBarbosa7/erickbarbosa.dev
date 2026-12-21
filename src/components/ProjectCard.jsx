@@ -29,7 +29,7 @@ const ProjectCard = ({ project, thumbnail, portrait = false, onOpen }) => {
           ? `Ver más detalles de ${project.name}`
           : undefined
       }
-      className={`group flex flex-col overflow-hidden rounded-[2rem] border border-stone-200 bg-white transition-all duration-300 hover:shadow-xl hover:shadow-stone-900/5 dark:border-stone-800 dark:bg-stone-900 dark:hover:shadow-black/30 ${
+      className={`group flex h-full flex-col overflow-hidden rounded-[2rem] border border-stone-200 bg-white transition-all duration-300 hover:shadow-xl hover:shadow-stone-900/5 dark:border-stone-800 dark:bg-stone-900 dark:hover:shadow-black/30 ${
         isInteractive
           ? 'cursor-pointer hover:-translate-y-1 hover:border-stone-400 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-stone-900 dark:hover:border-stone-600'
           : 'hover:-translate-y-1 hover:border-stone-400 dark:hover:border-stone-600'
