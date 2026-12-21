@@ -56,3 +56,4 @@ La sección de proyectos es lo primero que revisa un reclutador, y hoy sus porta
 - Estilo con marco de navegador o teléfono (decidido 2026-12-21).
 - Bravo y Nestly usan placeholder tipográfico (decidido 2026-12-21).
 - El tipo de marco se decide por la proporción de cada captura (vertical = teléfono), así que el campo `portrait` de los datos deja de ser necesario.
+- Ajuste posterior (2026-12-21): se quitó la ventana de navegador y el panel gris de la portada para evitar el doble contorno. La captura horizontal ocupa la portada con un margen fino y esquinas concéntricas a la tarjeta; el teléfono y el placeholder se mantienen.
