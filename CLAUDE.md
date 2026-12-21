@@ -13,6 +13,8 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
   - Campos opcionales en los datos deben manejarse con renderizado condicional, sin romper la UI.
   - Accesibilidad: `alt` descriptivo en imágenes, `aria-label` en botones solo con ícono, enlaces externos con `rel="noopener noreferrer"`.
   - Antes de dar un cambio por terminado: `npm run lint` y `npm run build` sin errores.
+- **Spec-Driven Development.** Toda feature nueva empieza con una spec en `specs/NNN-nombre-feature/` (`spec.md` → `plan.md` → `tasks.md`, copiando de `specs/_templates/`). No escribir código hasta que el usuario apruebe la spec. Flujo completo en `specs/README.md`.
+- **Flujo de GitHub.** Nunca commitear directo a `main`. Cada cambio va en una rama (`feat/NNN-...`, `fix/...`, `chore/...`, `docs/...`) y entra por Pull Request usando `.github/pull_request_template.md`, con merge *squash*. Mensajes de commit con Conventional Commits en español (`feat: agrega sección de educación`). Push y PR solo cuando el usuario lo pida.
 
 ## Overview
 
